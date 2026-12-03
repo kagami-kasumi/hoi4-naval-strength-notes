@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this research note using the author and canonical repository URL below."
+title: "HOI4 naval strength: ship counts and sub-unit weights"
+authors:
+  - name: "kagami-kasumi"
+    website: "https://github.com/kagami-kasumi"
+version: 0.1.0
+url: "https://github.com/kagami-kasumi/hoi4-naval-strength-notes"
+abstract: "A bilingual documentation-based research note on naval_strength_comparison and sub_unit_def_weights, distinguishing documented behavior from hypotheses about naval_strength_ratio."
+preferred-citation:
+  type: report
+  title: "HOI4 naval strength: ship counts and sub-unit weights"
+  authors:
+    - name: "kagami-kasumi"
+  year: 2026
+  version: 0.1.0
+  url: "https://github.com/kagami-kasumi/hoi4-naval-strength-notes"
